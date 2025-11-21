@@ -1,0 +1,15 @@
+{
+    "companies": [
+        {
+            "name": "Company 1",
+            "url": "https://www.company1.com"
+        },
+        {
+            "name": "Company 2",
+            "url": "https://www.company2.com"
+        }
+    ],
+    "workers": 10,
+    "interval": 60000,
+    "headless": true
+}

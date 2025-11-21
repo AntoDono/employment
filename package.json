@@ -1,0 +1,22 @@
+{
+  "name": "employment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AntoDono/employment.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AntoDono/employment/issues"
+  },
+  "homepage": "https://github.com/AntoDono/employment#readme",
+  "dependencies": {
+    "puppeteer": "^24.31.0"
+  }
+}
